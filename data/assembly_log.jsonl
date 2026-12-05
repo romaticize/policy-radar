@@ -739,3 +739,9 @@
 {"timestamp": "2026-12-05T17:04:03.127644+05:30", "date": "2026-12-05", "channel": "telegram", "assembled_by": "fallback", "sent": false}
 {"timestamp": "2026-12-05T17:04:12.625100+05:30", "date": "2026-12-05", "channel": "editor", "attempt": 0, "structural_violations": [], "editorial_violations": [], "outcome": "crashed", "error": "ClientError: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}"}
 {"timestamp": "2026-12-05T17:04:13.751503+05:30", "date": "2026-12-05", "channel": "card", "assembled_by": "fallback", "sent": false}
+{"timestamp": "2026-12-05T17:04:20.545869+05:30", "date": "2026-12-05", "channel": "telegram", "assembled_by": "fallback", "sent": false}
+{"timestamp": "2026-12-05T17:04:21.166501+05:30", "date": "2026-12-05", "channel": "telegram", "assembled_by": "fallback", "sent": true}
+{"timestamp": "2026-12-05T17:04:23.052390+05:30", "date": "2026-12-05", "channel": "email", "assembled_by": "personal_brief"}
+{"timestamp": "2026-12-05T17:04:23.288023+05:30", "date": "2026-12-05", "channel": "email", "assembled_by": "personal_brief", "detail": "AI generation failed \u2014 template saved, email skipped"}
+{"channel": "alerts", "date": "2026-12-05", "assembled_by": "fallback", "timestamp": "2026-12-05T17:04:25.170013+05:30", "sent": true}
+{"timestamp": "2026-12-06T05:02:22.445091+05:30", "date": "2026-12-06", "channel": "telegram", "assembled_by": "fallback", "sent": false}

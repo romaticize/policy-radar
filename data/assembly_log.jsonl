@@ -776,4 +776,6 @@
 {"timestamp": "2026-12-10T20:33:15.294766+05:30", "date": "2026-12-10", "channel": "email", "assembled_by": "personal_brief"}
 {"timestamp": "2026-12-10T20:33:15.440869+05:30", "date": "2026-12-10", "channel": "email", "assembled_by": "personal_brief", "detail": "AI generation failed \u2014 template saved, email skipped"}
 {"channel": "alerts", "date": "2026-12-10", "assembled_by": "fallback", "timestamp": "2026-12-10T20:33:17.490097+05:30", "sent": true}
-{"timestamp": "2026-12-11T13:05:15.838182+05:30", "date": "2026-12-11", "channel": "telegram", "assembled_by": "fallback", "sent": false}
+{"timestamp": "2026-12-11T21:21:18.573618+05:30", "date": "2026-12-11", "channel": "telegram", "assembled_by": "fallback", "sent": false}
+{"timestamp": "2026-12-11T21:21:28.543085+05:30", "date": "2026-12-11", "channel": "editor", "attempt": 0, "structural_violations": [], "editorial_violations": [], "outcome": "crashed", "error": "ClientError: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"timestamp": "2026-12-11T21:21:29.792960+05:30", "date": "2026-12-11", "channel": "card", "assembled_by": "fallback", "sent": false}

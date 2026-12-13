@@ -1,36 +1,37 @@
 {
-  "last_run": "2026-12-11T15:51:15.240393+00:00",
+  "last_run": "2026-12-13T05:58:01.217196+00:00",
   "status": "success",
   "statistics": {
-    "total_articles": 1645,
-    "trending_topics": 8,
+    "total_articles": 1646,
+    "trending_topics": 9,
     "categories": {
-      "Finance": 208,
-      "Legal": 255,
-      "Governance": 217,
-      "Trade": 120,
-      "Civil Liberties": 39,
-      "Foreign": 129,
-      "Politics": 293,
-      "Technology": 83,
-      "Health": 43,
+      "Governance": 197,
+      "Foreign": 156,
+      "Trade": 152,
+      "Finance": 187,
+      "Politics": 289,
+      "Legal": 214,
+      "Defence": 39,
+      "Civil Liberties": 45,
       "Infrastructure": 58,
-      "Energy": 61,
-      "Agriculture": 37,
-      "Telecom": 6,
-      "Urban": 14,
-      "Welfare": 5,
-      "Labour": 12,
-      "Environment": 17,
-      "Data Privacy": 2,
-      "Defence": 32,
-      "DeepTech": 11,
-      "Education": 3
+      "Technology": 94,
+      "Environment": 23,
+      "Agriculture": 47,
+      "Health": 40,
+      "Urban": 12,
+      "Energy": 54,
+      "Fintech": 3,
+      "Labour": 10,
+      "Telecom": 7,
+      "Welfare": 4,
+      "DeepTech": 10,
+      "Education": 4,
+      "Data Privacy": 1
     },
     "priorities": {
       "critical": 49,
       "high": 197,
-      "medium": 1399
+      "medium": 1400
     }
   }
 }

@@ -819,3 +819,9 @@
 {"timestamp": "2026-12-19T11:23:06.236849+05:30", "date": "2026-12-19", "channel": "telegram", "assembled_by": "fallback", "sent": false}
 {"timestamp": "2026-12-19T11:23:14.981596+05:30", "date": "2026-12-19", "channel": "editor", "attempt": 0, "structural_violations": [], "editorial_violations": [], "outcome": "crashed", "error": "ClientError: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}"}
 {"timestamp": "2026-12-19T11:23:15.948829+05:30", "date": "2026-12-19", "channel": "card", "assembled_by": "fallback", "sent": false}
+{"timestamp": "2026-12-19T11:23:21.523378+05:30", "date": "2026-12-19", "channel": "telegram", "assembled_by": "fallback", "sent": false}
+{"timestamp": "2026-12-19T11:23:22.903763+05:30", "date": "2026-12-19", "channel": "telegram", "assembled_by": "fallback", "sent": true}
+{"timestamp": "2026-12-19T11:23:24.633237+05:30", "date": "2026-12-19", "channel": "email", "assembled_by": "personal_brief"}
+{"timestamp": "2026-12-19T11:23:24.827868+05:30", "date": "2026-12-19", "channel": "email", "assembled_by": "personal_brief", "detail": "AI generation failed \u2014 template saved, email skipped"}
+{"channel": "alerts", "date": "2026-12-19", "assembled_by": "fallback", "timestamp": "2026-12-19T11:23:27.075611+05:30", "sent": true}
+{"timestamp": "2026-12-20T00:28:36.642913+05:30", "date": "2026-12-20", "channel": "telegram", "assembled_by": "fallback", "sent": false}

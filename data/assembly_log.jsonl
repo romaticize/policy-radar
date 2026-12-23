@@ -848,4 +848,6 @@
 {"timestamp": "2026-12-22T12:45:50.401855+05:30", "date": "2026-12-22", "channel": "email", "assembled_by": "personal_brief"}
 {"timestamp": "2026-12-22T12:45:50.588165+05:30", "date": "2026-12-22", "channel": "email", "assembled_by": "personal_brief", "detail": "AI generation failed \u2014 template saved, email skipped"}
 {"channel": "alerts", "date": "2026-12-22", "assembled_by": "fallback", "timestamp": "2026-12-22T12:45:53.104936+05:30", "sent": true}
-{"timestamp": "2026-12-23T02:20:17.561384+05:30", "date": "2026-12-23", "channel": "telegram", "assembled_by": "fallback", "sent": false}
+{"timestamp": "2026-12-23T12:12:52.758478+05:30", "date": "2026-12-23", "channel": "telegram", "assembled_by": "fallback", "sent": false}
+{"timestamp": "2026-12-23T12:13:01.610162+05:30", "date": "2026-12-23", "channel": "editor", "attempt": 0, "structural_violations": [], "editorial_violations": [], "outcome": "crashed", "error": "ClientError: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"timestamp": "2026-12-23T12:13:02.590079+05:30", "date": "2026-12-23", "channel": "card", "assembled_by": "fallback", "sent": false}
